@@ -1,0 +1,83 @@
+.single-post {
+    background: #fff;
+    font-family: 'Playfair', serif;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.single-post-wrapper {
+    margin: 2rem auto;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+        "title image"
+        "meta meta"
+        "content content";
+    gap: 2rem;
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+}
+
+.single-post-title {
+    font-size: 5rem;
+    font-family: 'Fleur De Leah', serif;
+    color: #0d1e39;
+    text-shadow: 0 2px 8px #e6c20033, 0 1px 0 #fffbe6;
+    grid-area: title;
+}
+
+.single-post-meta {
+    color: #666;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    grid-area: meta;
+}
+
+.single-post-image {
+    grid-area: image;
+}
+
+.single-post-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(21,101,192,0.10);
+}
+
+.single-post-content {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #222;
+    grid-area: content;
+    margin-top: 2rem;
+}
+
+.sidebar {
+    margin: 2rem auto;
+}
+
+/* --- Responsiv layout --- */
+@media (max-width: 900px) {
+    .single-post-wrapper {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "image"
+            "meta"
+            "content";
+        padding: 1.2rem;
+    }
+
+    .single-post-title {
+        text-align: center;
+    }
+
+    .single-post-image {
+        margin-top: 1.2rem;
+    }
+
+    .content-with-sidebar {
+        margin: 0;
+    }
+}

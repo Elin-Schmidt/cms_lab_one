@@ -1,0 +1,112 @@
+#snow, #snow-header {
+  background: none;
+  background-image:
+    url('../img/snowflakes.png'),
+    url('../img/snowflakes.png'),
+    url('../img/snowflakes.png');
+  background-repeat: repeat;
+  background-size: 400px 400px, 600px 600px, 800px 800px;
+  background-blend-mode: normal, lighten, screen;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+  animation: snow1 60s linear infinite, snow2 90s linear infinite, snow3 120s linear infinite, snowX 80s linear infinite;
+  opacity: 0.85;
+}
+#snow::before, #snow::after, #snow-header::before, #snow-header::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+#snow::before {
+  background-image: url('../img/snowflakes.png');
+  background-size: 400px 400px;
+  background-repeat: repeat;
+  opacity: 0.5;
+  animation: snow1 60s linear infinite;
+}
+#snow::after {
+  background-image: url('../img/snowflakes.png');
+  background-size: 800px 800px;
+  background-repeat: repeat;
+  opacity: 0.25;
+  animation: snow3 120s linear infinite;
+}
+#snow-header {
+  background: none;
+  font-family: Androgyne;
+  background-image:
+    url('../img/snowflakes.png'),
+    url('../img/snowflakes.png'),
+    url('../img/snowflakes.png');
+  background-repeat: repeat;
+  background-size: 400px 400px, 600px 600px, 800px 800px;
+  background-blend-mode: normal, lighten, screen;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  pointer-events: none;
+  animation: snow1 60s linear infinite, snow2 90s linear infinite, snow3 120s linear infinite, snowX 80s linear infinite;
+  opacity: 0.85;
+  height: 100%;
+  min-height: 60px;
+  max-height: 100px;
+}
+.site-header {
+  position: relative;
+  overflow: visible;
+}
+
+.site-header .title-search {
+  position: relative;
+  z-index: 2;
+}
+#snow-header {
+  top: 0;
+  height: 100%;
+  min-height: 60px;
+  max-height: 100px;
+  pointer-events: none;
+}
+
+@keyframes snow1 {
+  0% { background-position: 0px 0px, 0px 0px, 0px 0px; }
+  100% { background-position: 100px 1000px, 0px 0px, 0px 0px; }
+}
+@keyframes snow2 {
+  0% { background-position: 0px 0px, 0px 0px, 0px 0px; }
+  100% { background-position: 0px 0px, -120px 1200px, 0px 0px; }
+}
+@keyframes snow3 {
+  0% { background-position: 0px 0px, 0px 0px, 0px 0px; }
+  100% { background-position: 0px 0px, 0px 0px, 180px 1600px; }
+}
+@keyframes snowX {
+  0% { background-position: 0px 0px, 0px 0px, 0px 0px; }
+  100% { background-position: -80px 800px, 80px 1000px, -60px 1200px; }
+}
+
+/* --- MEDIA QUERIES --- */
+@media (max-width: 900px) {
+    .snow-container {
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 180px;
+        pointer-events: none;
+    }
+    .snow {
+        width: 100vw;
+        height: 180px;
+    }
+}

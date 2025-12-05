@@ -1,0 +1,142 @@
+/* =========================================
+   BASE LAYOUT
+========================================= */
+
+.template-text-bild-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 2.5rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    box-sizing: border-box;
+}
+
+/* Textblock */
+
+.template-text-bild-text {
+    flex: 2 1 340px;
+    min-width: 220px;
+    max-width: 700px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 1.2rem;
+    margin: 0;
+    text-align: left;
+    box-shadow: 0 4px 24px #c6282822;
+}
+
+.template-text-bild-text p {
+    margin-bottom: 1.1em;
+    line-height: 1.7;
+}
+
+.template-text-bild-text ul {
+    margin: 0 0 1.2em 1.5em;
+    padding-left: 0.5em;
+}
+
+.template-text-bild-text li {
+    margin-bottom: 0.5em;
+}
+
+.template-text-bild-text strong {
+    color: #c62828;
+}
+
+.template-text-bild-text em {
+    color: #24543e;
+}
+
+/* Bildblock */
+
+.template-text-bild-image {
+    flex: 1 1 320px;
+    min-width: 220px;
+    max-width: 420px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 1.2rem 0 1.2rem 1.2rem;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px #c6282822;
+}
+
+.template-text-bild-image img {
+    width: 100%;
+    height: auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 16px #c6282822;
+    transition: box-shadow 0.2s;
+}
+
+.template-text-bild-image img:hover {
+    box-shadow: 0 8px 32px #c6282822;
+}
+
+
+/* =========================================
+   MEDIA QUERY – MAX 900px
+========================================= */
+
+@media (max-width: 900px) {
+
+    .template-text-bild-layout {
+        flex-direction: column;
+        gap: 1.2rem;
+        padding: 0 0.5rem;
+    }
+
+    .template-text-bild-text {
+        min-width: 0;
+        padding: 1.2rem 0.7rem;
+        border-radius: 14px;
+        font-size: 1rem;
+        box-shadow: 0 2px 8px rgba(200,40,40,0.06);
+    }
+
+    .template-text-bild-image {
+        max-width: 100%;
+        justify-content: center;
+        padding: 0;
+        border-radius: 14px;
+        box-shadow: 0 2px 8px #c6282822;
+    }
+
+    .template-text-bild-image img {
+        border-radius: 14px;
+    }
+}
+
+
+/* =========================================
+   MEDIA QUERY – MAX 600px
+========================================= */
+
+@media (max-width: 600px) {
+
+    .template-text-bild-layout {
+        gap: 0.7rem;
+        padding: 0 0.9rem;
+    }
+
+    .template-text-bild-text {
+        font-size: 0.98rem;
+        border-radius: 10px;
+        order: 2;
+    }
+
+    .template-text-bild-image {
+        max-width: 100vw;
+        border-radius: 10px;
+        order: 1;
+    }
+
+    .template-text-bild-image img {
+        border-radius: 10px;
+    }
+}

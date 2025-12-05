@@ -1,0 +1,56 @@
+.history-content {
+    background: #fffdfa;
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(200,40,40,0.07), 0 0.5px 0 #fff6 inset;
+    padding: 2.5rem 2rem 2rem;
+    margin-bottom: 2rem;
+    font-size: 1.13rem;
+    color: #2d2d2d;
+    min-height: 350px;
+    text-align: left;
+    font-family: 'Playfair', serif;
+}
+
+.history-content h2,
+.history-content h3 {
+    font-family: inherit;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    margin-top: 0;
+}
+
+.history-content h2 {
+    color: #c62828;
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+}
+
+.history-content h3 {
+    color: #388e3c;
+    font-size: 1.25rem;
+    margin-top: 2.2rem;
+    margin-bottom: 0.7rem;
+}
+
+.history-content p,
+.history-content ul {
+    margin-bottom: 1.2em;
+    line-height: 1.7;
+}
+
+.history-content ul {
+    margin-left: 1.5em;
+    padding-left: 0.5em;
+}
+
+.history-content li {
+    margin-bottom: 0.5em;
+}
+
+.history-content strong {
+    color: #c62828;
+}
+
+.history-content em {
+    color: #24543e;
+}

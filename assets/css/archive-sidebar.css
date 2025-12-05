@@ -1,0 +1,152 @@
+/* --- BASSTYLING FÖR SÖKFÄLT --- */
+
+.widget_search input[type="text"],
+.widget_search input[type="search"],
+.sidebar input[type="search"] {
+    width: 100%;
+    padding: 0.5rem;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.widget_search input[type="search"]::placeholder,
+.sidebar input[type="search"]::placeholder {
+    color: #999;
+}
+
+/* --- FORM LAYOUT --- */
+
+.widget_search form,
+.sidebar form {
+    margin-bottom: 2.5rem;
+    padding: 0.5rem;
+}
+
+/* --- KNAPPAR --- */
+
+.widget_search button,
+.widget_search input[type="submit"],
+.sidebar button {
+    margin-top: 0.5rem;
+    width: 100%;
+    padding: 0.5rem;
+    background-color: #c62828;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* --- SIDEBAR / WIDGET --- */
+
+.widget-title {
+    margin-bottom: 0.2em;
+}
+
+.widget,
+.widget * {
+    text-transform: capitalize;
+}
+
+/* --- LAYOUT FÖR ARKIVSIDA MED SIDOPANEL --- */
+
+.content-with-sidebar {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    max-width: 1400px;
+    margin: 6rem auto;
+    padding: 0 1rem;
+}
+
+.main-content {
+    flex: 2 1 0;
+    min-width: 0;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.sidebar {
+    flex: 0 0 269px;
+    max-width: 269px;
+    width: 100%;
+    background: #f5f5f5;
+    border-radius: 16px;
+    padding: 2rem 1rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    text-align: left;
+    position: relative;
+    border: 5px solid;
+    border-image: linear-gradient(
+        120deg,
+        #fff 0%,
+        #c62828 20%,
+        #ff5252 50%,
+        #fff 80%,
+        #b71c1c 100%
+    ) 1;
+    background-clip: padding-box;
+}
+
+/* --- SIDEBAR TYPOGRAFI OCH LISTOR --- */
+
+.sidebar h2 {
+    font-size: 1.2rem;
+    margin: 0 0 0.5rem 0;
+    color: #c62828;
+    font-weight: 700;
+    padding-left: 0.5rem;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0 0 0 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.sidebar ul li {
+    margin-bottom: 0.5rem;
+}
+
+.sidebar a {
+    color: #388e3c;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.15s;
+}
+
+.sidebar a:hover {
+    color: #1b5e20;
+    text-decoration: underline;
+}
+
+/* Undermenyer */
+.sidebar ul ul {
+    margin-left: 1.2em;
+    border-left: 2px solid #e0e0e0;
+    padding-left: 1em;
+}
+
+.sidebar ul ul li {
+    font-size: 0.97em;
+    color: #555;
+}
+
+.sidebar ul ul ul {
+    margin-left: 1em;
+    border-left: 1px dashed #ccc;
+}
+
+/* --- MEDIA QUERIES --- */
+
+@media (max-width: 900px) {
+    .sidebar {
+        width: 100%;
+        margin-bottom: 1.5rem;
+        padding: 1.2rem 0.7rem;
+        border-radius: 14px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+}

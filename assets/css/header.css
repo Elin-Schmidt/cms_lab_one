@@ -1,0 +1,190 @@
+/* ========== FONT ========== */
+@font-face {
+    font-family: 'Fleur De Leah';
+    src: url('../fonts/FleurDeLeah-Regular.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+/* ========== HEADER ========== */
+.site-header {
+    background: linear-gradient(181.5deg, #0d1e39 0%, #152a4d 78%, #fff 78.5%);
+    padding: 0;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    z-index: 100;
+}
+
+.header-title {
+    font-family: 'Fleur De Leah', serif;
+    font-size: 4rem;
+    color: whitesmoke;
+    text-align: right;
+    margin: 0.5rem 2rem;
+    text-shadow:
+        0 2px 8px #e6c20088,
+        0 1px 0 #fffbe6,
+        2px 4px 12px #0d1e3955,
+        0 0 2px #fff;
+    position: relative;
+    z-index: 2;
+}
+
+/* Title + search higher stacking */
+.header-title,
+.title-search form,
+.title-search input[type="text"],
+.title-search button {
+    position: relative;
+    z-index: 2;
+}
+
+/* ========== DESKTOP NAV ========== */
+nav {
+    background: linear-gradient(180deg, #14532d 0%, #0a3d1a 80%, #1e6b3a 100%);
+    box-shadow:
+        0 4px 24px #0008 inset,
+        0 1px 0 #fff3 inset;
+    border-bottom: 4px solid #c62828;
+    border-radius: 0 0 32px 32px;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin-left: 2rem;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: 600;
+    display: block;
+    font-family: 'Playfair', serif;
+}
+
+/* ========== HAMBURGER BUTTON ========== */
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 52px;
+    height: 52px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 10001;
+}
+
+.nav-toggle-bar {
+    width: 36px;
+    height: 4px;
+    background: #fff;
+    margin: 4px 0;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+/* Hamburger → cross */
+.nav-toggle.nav-open {
+    background: #c62828 !important;
+    border-radius: 8px;
+}
+
+.nav-toggle.nav-open .nav-toggle-bar:nth-child(1) {
+    transform: translateY(11px) rotate(45deg);
+}
+.nav-toggle.nav-open .nav-toggle-bar:nth-child(2) {
+    opacity: 0;
+}
+.nav-toggle.nav-open .nav-toggle-bar:nth-child(3) {
+    transform: translateY(-11px) rotate(-45deg);
+}
+
+/* ========== OVERLAY ========== */
+.nav-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    opacity: 0;
+    z-index: 998;
+    transition: opacity 0.3s;
+}
+.nav-overlay.nav-overlay-open {
+    display: block;
+    opacity: 1;
+}
+
+/* ========== MOBILE NAV ========== */
+@media (max-width: 900px) {
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .main-nav {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(180deg, #14532d 0%, #0a3d1a 80%, #1e6b3a 100%);
+        box-shadow:
+            0 4px 24px #0008 inset,
+            0 1px 0 #fff3 inset;
+        z-index: 9999;
+        padding-top: 60px;
+        transform: translateY(-120%);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform 0.3s, opacity 0.3s;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-nav.nav-open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        width: 100%;
+        margin-left: 0;
+        padding: 0;
+        gap: 0;
+    }
+
+    .main-nav ul li a {
+        padding: 16px 18px;
+        width: 100%;
+        text-align: left;
+        border-bottom: 1px solid #1e6b3a;
+    }
+
+    .title-search {
+        padding-top: 3.5rem;
+    }
+}
+
+/* ========== SMALL SCREENS ========== */
+@media (max-width: 400px) {
+    .header-title {
+        font-size: 3.5rem;
+    }
+}

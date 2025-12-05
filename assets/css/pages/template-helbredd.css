@@ -1,0 +1,114 @@
+/* =========================================
+   BASE STYLES – HELBREDD LAYOUT
+========================================= */
+
+.template-helbredd-layout {
+    background: #fffdfa;
+    border-radius: 22px;
+    box-shadow: 0 4px 24px rgba(200, 40, 40, 0.10), 0 0.5px 0 #fff6 inset;
+    padding: 3.5rem 3rem 3rem;
+    margin: 0 auto 2.5rem;
+    max-width: 1200px;
+    min-height: 350px;
+    font-size: 1.18rem;
+    color: #2d2d2d;
+    text-align: left;
+}
+
+.template-helbredd-layout img {
+    display: block;
+    max-width: 90%;
+    margin: 2rem auto;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px #c6282822;
+}
+
+.template-helbredd-layout h2,
+.template-helbredd-layout h3 {
+    font-family: 'Playfair', serif;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.template-helbredd-layout h2 {
+    color: #c62828;
+    font-size: 2rem;
+    margin: 0 0 1.2rem;
+}
+
+.template-helbredd-layout h3 {
+    color: #388e3c;
+    font-size: 1.25rem;
+    margin: 2.2rem 0 0.7rem;
+}
+
+.template-helbredd-layout p {
+    margin-bottom: 1.1em;
+    line-height: 1.7;
+}
+
+.template-helbredd-layout ul {
+    margin: 0 0 1.2em 1.5em;
+    padding-left: 0.5em;
+}
+
+.template-helbredd-layout li {
+    margin-bottom: 0.5em;
+}
+
+.template-helbredd-layout strong {
+    color: #c62828;
+}
+
+.template-helbredd-layout em {
+    color: #24543e;
+}
+
+
+/* =========================================
+   MEDIA QUERY – MAX 900px
+========================================= */
+
+@media (max-width: 900px) {
+
+    .template-helbredd-layout {
+        padding: 1.2rem 0.5rem;
+        border-radius: 14px;
+        font-size: 1rem;
+        box-shadow: 0 2px 8px rgba(200,40,40,0.06);
+    }
+
+    .template-helbredd-layout img {
+        max-width: 100%;
+        margin: 1rem auto;
+        border-radius: 10px;
+    }
+}
+
+
+/* =========================================
+   MEDIA QUERY – MAX 600px
+========================================= */
+
+@media (max-width: 600px) {
+
+    .template-helbredd-layout {
+        padding: 0.7rem 0.2rem;
+        border-radius: 10px;
+        font-size: 0.98rem;
+    }
+
+    .template-helbredd-layout img {
+        max-width: 100vw;
+        margin: 0.7rem auto;
+        border-radius: 10px;
+    }
+
+    .template-helbredd-layout h2 {
+        font-size: 1.2rem;
+    }
+
+    .template-helbredd-layout h3 {
+        font-size: 1rem;
+    }
+}

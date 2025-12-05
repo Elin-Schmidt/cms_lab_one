@@ -1,0 +1,126 @@
+
+/* --- Baslayout --- */
+
+.template-text-vansterSidomeny-layout {
+    display: flex;
+    flex-direction: row;
+    gap: 4.5rem;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 3.5rem auto 2.5rem auto;
+    padding: 0 2rem;
+}
+
+.template-text-vansterSidomeny-main {
+    flex: 2 1 0;
+    min-width: 0;
+    max-width: 1000px;
+    width: 100%;
+    text-align: left;
+    background: #fffdfa;
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(200, 40, 40, 0.07);
+    order: 2;
+}
+.template-text-vansterSidomeny-main h2 {
+    color: #c62828;
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    letter-spacing: 0.01em;
+}
+.template-text-vansterSidomeny-main h3 {
+    color: #388e3c;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+    font-size: 1.25rem;
+    letter-spacing: 0.01em;
+}
+.template-text-vansterSidomeny-main p {
+    margin-bottom: 1.1em;
+    line-height: 1.7;
+}
+.template-text-vansterSidomeny-main ul {
+    margin-left: 1.5em;
+    margin-bottom: 1.2em;
+    padding-left: 0.5em;
+    list-style: none;
+}
+
+.template-text-vansterSidomeny-sidebar {
+    flex: 0 0 269px;
+    max-width: 269px;
+    order: 1;
+}
+
+/* Widget styling */
+.template-text-vansterSidomeny-sidebar .widget {
+    margin-bottom: 2.2rem;
+    background: #fff;
+    text-align: left;
+    width: fit-content;
+    border-radius: 18px;
+    padding: 1.5rem 2.5rem 1.5rem 1.2rem;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+    position: relative;
+    border: 5px solid;
+    border-image: linear-gradient(120deg, #fff 0%, #c62828 20%, #ff5252 50%, #fff 80%, #b71c1c 100%) 1;
+    background-clip: padding-box;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.template-text-vansterSidomeny-sidebar .widget-title {
+    color: #c62828;
+    font-family: 'Playfair', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.template-text-vansterSidomeny-sidebar ul {
+    list-style: none;
+    padding: 0.5rem 0 0 0;
+    margin: 0 0 1.5rem 0;
+}
+
+.template-text-vansterSidomeny-sidebar ul li {
+    margin-bottom: 0.5rem;
+}
+
+.template-text-vansterSidomeny-sidebar a {
+    color: #388e3c;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.15s;
+    padding-left: 1rem;
+}
+
+/* --- MEDIA QUERIES --- */
+@media (max-width: 900px) {
+    .template-text-vansterSidomeny-layout {
+        flex-direction: column;
+        gap: 1.2rem;
+        padding: 0 0.5rem;
+        margin: 2rem 0 0 0;
+        max-width: 100vw;
+    }
+    .template-text-vansterSidomeny-main {
+        max-width: 100vw;
+        width: 100%;
+        margin: 0;
+        padding: 0.5rem 1rem;
+        border-radius: 14px;
+        box-shadow: 0 2px 8px rgba(200,40,40,0.06);
+        order: 1;
+    }
+    .template-text-vansterSidomeny-sidebar {
+        max-width: 100vw;
+        width: 100%;
+        margin: 0 auto 2rem auto;
+        border-radius: 14px;
+        box-shadow: 0 2px 8px rgba(200,40,40,0.06);
+        padding: 1.2rem 0.7rem;
+        background: #f5f5f5;
+        order: 2;
+    }
+}

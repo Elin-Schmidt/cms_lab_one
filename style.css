@@ -1,0 +1,50 @@
+/*
+Theme Name: Christmas Theme
+Theme URI: https://example.com/
+Author: Elin Schmidt
+Author URI: https://example.com/
+Description: Ett juligt WordPress-tema.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: christmas-theme
+Tags: custom-theme, modular, responsive, christmas
+*/
+
+@font-face {
+    font-family: 'Playfair';
+    src: url('assets/fonts/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    font-family: 'Playfair', serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.site-wrapper {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.page-wrapper {
+    flex: 1 0 auto;
+    overflow-y: auto;
+    min-height: 0;
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+.container {
+    max-width: 1110px;
+    min-height: 65vh;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
